@@ -8,7 +8,7 @@ class LoginPage:
     def navigate(self):
         self.page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
 
-    def login(self, user, pwd):
-        self.page.fill(self.username, user)
+    def login(self, userid, pwd):
+        self.page.fill(self.username, userid)
         self.page.fill(self.password, pwd)
         self.page.click(self.login_btn)
